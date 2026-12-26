@@ -1,6 +1,0 @@
-kivy>=2.3.1
-bleak>=0.22
-pyserial>=3.5
-# Solo Raspberry Pi:
-# gpiozero
-# Opcionales (no van por pip): Wireshark/tshark, BlueZ, NetworkManager, caeruleus. Ver docs/WIRELESS.md
