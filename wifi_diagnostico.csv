@@ -1,0 +1,6 @@
+﻿ssid,bssid,channel,frequency_mhz,band,rssi_pct,rssi_dbm
+CyberLab-24,AA:11:22:33:44:01,1,2412,2.4 GHz,82,
+CyberLab-24,AA:11:22:33:44:02,6,2437,2.4 GHz,60,
+Nearby-WiFi,BB:11:22:33:44:03,1,2412,2.4 GHz,45,
+CyberLab-5G,AA:11:22:33:44:04,44,5220,5 GHz,70,
+WiFi-6E-Lab,CC:11:22:33:44:05,5,5975,6 GHz,35,
